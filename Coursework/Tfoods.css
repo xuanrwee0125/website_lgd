@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*Horizontal Nav*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: rgb(91, 91, 195);
+    padding: 0.5em 2em;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-li {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-li:hover {
+    background: #85e3fd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.1);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(images/1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    text-align: left;
+    padding: 1em 0;
+    position: relative;
+}
+
+h1{
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+
+.food-section {
+    display: flex;
+    text-align: left;
+    padding: 2em;
+    gap: 2em;
+}
+
+img {
+    max-width: 50%;
+    height: 50%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+footer {
+    text-align: right;
+    padding: 1em;
+    background: solid white;
+    color: white;
+    margin-top: 2em;
+}
+
+@media (max-width: 700px) {
+  .food-section {
+    flex-direction: column;
+  }
+  .food-section.reverse {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Malaysia's States Local Famous Food</title>
+    <style>
+/*Horizontal Nav*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(91, 91, 195);
+  padding: 0.5em 2em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-li {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: 0.3s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-li:hover {
+  background:#85e3fd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.1);
+}
+
+.logo {
+  color:white;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(images/1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #333;
+    margin: 0;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 50px;
+    padding-bottom: 40px;
+}
+
+.form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: scale(0.03);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: scale(0.03);
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+</style>
+<body>
+    
+    <header>
+        <h1>Malaysia States Local Famous Food</h1>
+    </header>
+
+  <nav class="navbar">
+    <a href="Home page.html" class="nav-li" alt="Malaysia States Local Famous Food">Home</a>
+    <a href="About page.html" class="nav-li" alt="About">About</a>
+    <a href="Help page.html" class="nav-li" alt="Help">Help</a>
+    <a href="contact.html" class="nav-li" alt="Contact">Contact</a>
+    <a href="Login.html" class="nav-li" alt="Login" >Login/Sign up</a>
+    <a href="Share your dishes.html" class="nav-li" alt="Share your dishes">Share your dishes</a>
+    <br>
+    <a href="Gallery.html" class="nav-li" alt="Gallery">Gallery</a>
+  </nav>
+
+    <div class="login">
+        <form action="Home page.html" method="post" class="form-container">
+            <h1>Login/Sign Up</h1>
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="input-group">
+                <label for="dob">Date of Birth</label>
+                <br>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </div>
+            </div>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" required>
+            </div>
+            <div class="input-group">
+                <label for="address">Address</label><br>
+                <textarea style="width: 395px; height: 100px;" id="text" name="address" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+    </div>
+</body>
+</html>

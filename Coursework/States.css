@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*Horizontal Nav*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    flex-wrap: wrap;
+    background-color: rgb(91, 91, 195);
+    padding: 0.5em 2em;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-li {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-li:hover {
+    background: #85e3fd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.1);
+}
+
+.columnBig {
+    width: 60%;
+    max-width: 700px;
+    padding: 10px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(images/1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    position: relative;
+}
+
+.h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.state-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1em;
+    padding: 1em;
+}
+
+.state-card {
+    padding: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.img-card {
+    background: white;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    transition: (0.3s);
+    display: block;
+    margin: 0 auto;
+}
+
+.img-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(1.1);
+}
+
+@media (max-width: 700px) {
+  .columnBig {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .img-card {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+}
